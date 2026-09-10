@@ -8,8 +8,9 @@ interface CategoryBlock {
 }
 
 const mainCategories: CategoryBlock[] = [
-  { name: 'Démocratie directe', slug: 'democratie-directe' },
+  { name: 'Systèmes', slug: 'systemes' },
   { name: 'Énergie', slug: 'energie' },
+  { name: 'Systèmes de gouvernance', slug: 'systemes-de-gouvernance' },
   { name: 'Écologie', slug: 'ecologie' },
   { name: 'Monnaie', slug: 'monnaie' },
 ];
@@ -17,7 +18,7 @@ const mainCategories: CategoryBlock[] = [
 export function CategoryBlocks() {
   return (
     <section className="mb-12">
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
         {mainCategories.map((category) => (
           <Link
             key={category.slug}
